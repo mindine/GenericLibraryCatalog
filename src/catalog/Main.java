@@ -23,7 +23,7 @@ public class Main {
                     """);
 
             try {
-                System.out.print("\n Enter choice: ");
+                System.out.print("Enter choice: ");
                 choice = input.nextInt();
                 input.nextLine(); // consume leftover newLine
             } catch (Exception e) {
